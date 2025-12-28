@@ -1,0 +1,29 @@
+[
+  {
+    "scenario": 1,
+    "place": "Corporate Office",
+    "intent": "Challenge authority in a meeting",
+    "context": "during peak busy time, as a newcomer",
+    "verdict": "CAUTION",
+    "risk_score": 60,
+    "timestamp": "2025-12-28T15:34:14.395737"
+  },
+  {
+    "scenario": 2,
+    "place": "Creative Community",
+    "intent": "Share unfinished work for feedback",
+    "context": "in quiet period, as a regular member",
+    "verdict": "OK",
+    "risk_score": 0,
+    "timestamp": "2025-12-28T15:34:14.428188"
+  },
+  {
+    "scenario": 3,
+    "place": "Universal Place",
+    "intent": "Perform an unexpected public action",
+    "context": "during transition moment, as an outsider",
+    "verdict": "CAUTION",
+    "risk_score": 45,
+    "timestamp": "2025-12-28T15:34:14.460535"
+  }
+]
